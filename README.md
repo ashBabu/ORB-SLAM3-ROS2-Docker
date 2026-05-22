@@ -1,3 +1,6 @@
+### GoPro Instructions
+Please refer to [readme_gopro](readme_gopro.md)
+
 # ORB-SLAM3 ROS2 Wrapper Docker
 
 This repository contains a dockerized comprehensive wrapper for ORB-SLAM3 on ROS 2 Humble for Ubuntu 22.04.
